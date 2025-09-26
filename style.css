@@ -1,0 +1,90 @@
+body{
+    background-color: navy;
+}
+
+
+.cubo{
+    background-color: rgb(224, 94, 116);
+    width: 50px;
+    height:50px;
+    border:1px solid white;
+    margin: 5px;
+}
+.linha1{
+    display:flex;
+    background-color: navy;
+    width:960px;
+    height:96px;
+    gap:5px;
+    justify-content: flex-start;
+    padding: 9px;
+}
+.linha2{
+    display:flex;
+    background-color: navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: center;
+
+}
+.linha3{
+    display:flex;
+    background-color: navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: flex-end;
+}
+.linha4{
+    display:flex;
+    background-color: navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: space-between;
+}
+.linha5{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: space-around;
+}
+.linha6{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: space-evenly;
+}
+.linha7{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: center;
+}
+.linha8{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: space-between;
+}
+.linha9{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: space-around;
+}
+.linha10{
+    display:flex;
+    background-color:navy;
+    padding: 9px;
+    gap:5px;
+    justify-content: center;
+}
+.footer{
+    color:white;
+    display:flex;
+    justify-content: center;
+}

@@ -67,6 +67,7 @@ body{
     background-color:navy;
     padding: 9px;
     gap:5px;
+    flex-flow: row-reverse;
     justify-content: space-between;
 }
 .linha9{
